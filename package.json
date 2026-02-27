@@ -1,0 +1,31 @@
+{
+  "name": "@detonator/location",
+  "version": "1.0.1",
+  "description": "Location module for Detonator.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/iconshot/detonator-location.git"
+  },
+  "type": "module",
+  "main": "./dist/esm/index.js",
+  "types": "./dist/esm/index.d.ts",
+  "scripts": {
+    "remove-dist": "rm -rf dist",
+    "bundle-dist": "npm run remove-dist && tsc",
+    "build": "npm run bundle-dist",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "location",
+    "detonator",
+    "untrue"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "detonator": "^1.11.2",
+    "untrue": "^5.18.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
